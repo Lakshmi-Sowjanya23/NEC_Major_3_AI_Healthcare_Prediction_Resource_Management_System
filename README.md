@@ -5,7 +5,33 @@ A professional AI-powered healthcare platform developed using **Python** and **S
 ## 🚀 Live Demo
 
 🔗 **Application Link:**
-https://your-render-link-here.onrender.com
+https://nec-major-3-ai-healthcare-prediction.onrender.com
+
+---
+
+# 📸 Outputs
+
+## Patient Dashboard
+
+<p align="center">
+  <img src="output/patient_dashboard.png" width="900">
+</p>
+
+---
+
+## Doctor Dashboard
+
+<p align="center">
+  <img src="output/doctor_dashboard.png" width="900">
+</p>
+
+---
+
+## Admin Dashboard
+
+<p align="center">
+  <img src="output/admin_dashboard.png" width="900">
+</p>
 
 ---
 
@@ -81,32 +107,6 @@ AI_Healthcare_Prediction_Resource_Management_System
 ├── exports/
 └── output/
 ```
-
----
-
-# 📸 Outputs
-
-## Patient Dashboard
-
-<p align="center">
-  <img src="output/patient_dashboard.png" width="900">
-</p>
-
----
-
-## Doctor Dashboard
-
-<p align="center">
-  <img src="output/doctor_dashboard.png" width="900">
-</p>
-
----
-
-## Admin Dashboard
-
-<p align="center">
-  <img src="output/admin_dashboard.png" width="900">
-</p>
 
 ---
 
